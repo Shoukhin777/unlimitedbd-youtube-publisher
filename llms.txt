@@ -1,0 +1,18 @@
+# UnlimitedBD YouTube Publisher
+
+> Prepare reviewed private YouTube video upload metadata and optionally submit one video through an explicitly authorized Google API client.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Video title, description, tags, category ID, explicit made-for-kids declaration and optional local video.
+
+Outputs: Private videos.insert request payload or confirmed video ID from the official API.
+
+Limits: Private uploads only, no live upload without explicit --upload and separately authorized OAuth access token. No token acquisition, refresh, account linking, thumbnails or captions in this version. No automatic retries or mass upload. Official Google client is optional; quotas and verification apply.
